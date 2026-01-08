@@ -1,41 +1,55 @@
-# Student Registration Form
+# Student Registration Console Application
 
-A simple, responsive web form for student course registration with validation and real-time feedback.
+A modular Python console application for interactive student registration with validation and colorful terminal output.
 
 ## Features
 
-- **Student Registration**: Collect name, date of birth, phone, and course selection
-- **Age Validation**: Students must be at least 10 years old
-- **Phone Validation**: Rejects invalid patterns (all zeros, sequential numbers, etc.)
-- **Real-time Feedback**: Instant validation as users type
-- **Success Popup**: 3-second confirmation modal after registration
-- **Responsive Design**: Works on desktop and mobile devices
+- Interactive one-question-at-a-time interface
+- Comprehensive validation (age 10+, phone patterns, name formats)
+- Auto-capitalization and formatted output
+- Colorful ANSI terminal display
+- Modular architecture with separation of concerns
 
-## Files
+## Quick Start
 
-- `index.html` - Main form structure
-- `styles.css` - Clean white theme styling
-- `script.js` - Form validation and data handling
+```bash
+cd python_console_app
+python main.py
+```
 
-## Usage
+## Project Structure
 
-1. Open `index.html` in a web browser
-2. Fill out the registration form
-3. Submit to register student
-4. View success confirmation
-5. Form automatically resets for next registration
+```
+python_console_app/
+├── main.py                     # Entry point
+├── requirements.txt            # No dependencies
+└── src/
+    ├── controllers/           # Application flow
+    ├── models/               # Student data model
+    ├── services/             # Form processing
+    ├── utils/                # Console utilities
+    └── validators/           # Input validation
+```
 
-## Validation Rules
+## Sample Output
 
-- **Required Fields**: First Name, Last Name, Date of Birth, Phone Number, Course
-- **Age Requirement**: Minimum 10 years old
-- **Phone Format**: 10 digits, realistic number patterns only
-- **Date Range**: Valid birth dates (not future, not over 100 years ago)
+```
+============================================================
+Hello John!
+You are registered! Below are your details:
+============================================================
+Student ID        : STU1704067200123
+First Name        : John
+Middle Name       : N/A
+Last Name         : Doe
+Date of Birth     : 2005-03-15
+Phone Number      : 555-123-4567
+Desired Course    : Computer Science
+Registration Date : 2024-01-01 10:20:00
+============================================================
+```
 
-## Data Storage
+## Requirements
 
-Students are stored in a JavaScript array within the application. Each student receives:
-- Unique ID
-- All form data
-- Registration timestamp
-
+- Python 3.6+
+- No external dependencies
